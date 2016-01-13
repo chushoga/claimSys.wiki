@@ -9,6 +9,8 @@ to do:
   - delete files (place to remove files)
   - *edit file names if have time LOW PRIORITY
 
+***
+
 ### * add search
  **[search-by options]**
     - free-word
@@ -22,6 +24,9 @@ to do:
     - layout choice ( or table simple view(start with simple view))
   - body div scrollable
     - non-editable data (view-able only)
+
+***
+
 * add graph function
 
 * remove download btn from the chart button
