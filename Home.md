@@ -13,7 +13,7 @@ to do:
   [search-by options] 
     - free-word
     - date
-    - look: [_______________________________________________[date from:__________] [date to:__________]
+    - look: [_______________________________[date from:__________] [date to:__________]
 
   [layout]
     - Advanced (images with block layout)
