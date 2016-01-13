@@ -10,7 +10,7 @@ to do:
   - *edit file names if have time LOW PRIORITY
 
 ### * add search
- ** [search-by options] **
+ **[search-by options]**
     - free-word
     - date
     - look: [____________________________[date from:_____] [date to:_____]
