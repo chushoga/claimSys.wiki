@@ -2,20 +2,20 @@
 
 to do:
 
-* add place to drop invoices
+### # * add place to drop invoices
   - add directory
   - add files (place to drop files)
   - view files (place to view files)
   - delete files (place to remove files)
   - *edit file names if have time LOW PRIORITY
 
-* add search
-  [search-by options] 
+### * add search
+ ** [search-by options] **
     - free-word
     - date
     - look: [____________________________[date from:_____] [date to:_____]
 
-  [layout]
+  **[layout]**
     - Advanced (images with block layout)
     - Simple (table view)
   - make unmoving navi top
