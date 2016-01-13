@@ -1,6 +1,6 @@
-# Welcome to the claimSys wiki!
+CLAIM SYSTEM
 
-to do:
+# to do:
 
 ### * add place to drop invoices
   - add directory
@@ -13,16 +13,18 @@ to do:
 
 ### * add search
  **[search-by options]**
+
     - free-word
     - date
     - look: [____________________________[date from:_____] [date to:_____]
 
   **[layout]**
+
     - Advanced (images with block layout)
     - Simple (table view)
-  - make unmoving navi top
+    - make unmoving navi top
     - layout choice ( or table simple view(start with simple view))
-  - body div scrollable
+    - body div scrollable
     - non-editable data (view-able only)
 
 ***
