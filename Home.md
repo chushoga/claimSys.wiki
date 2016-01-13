@@ -2,7 +2,7 @@
 
 to do:
 
-### # * add place to drop invoices
+### * add place to drop invoices
   - add directory
   - add files (place to drop files)
   - view files (place to view files)
